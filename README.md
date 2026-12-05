@@ -1,4 +1,6 @@
 # Bloodship
+# Team Sanforce
+# Nadim Tanvir (BRAC University) and Nusrat Tasnim (University of Asia Pacific)
 
 **Connecting Blood. Connecting Lives.**
 
@@ -35,19 +37,10 @@ npm run build   # production build into dist/
 npm run preview # preview the production build
 ```
 
-## Deployment
-
-**Vercel:** import the GitHub repo, framework preset "Vite", build command `npm run build`, output directory `dist`, then Deploy.
-**Netlify:** same settings (build `npm run build`, publish `dist`).
-**GitHub Pages:** the build uses relative paths (`base: './'`), so upload/publish the contents of `dist/`.
-
-## Screenshots
-
-_Add screenshots here: `docs/landing.png`, `docs/matching.png`, `docs/donor.png`, `docs/tracking.png`._
 
 ## AI disclosure
 
-AI tools were used during development: this prototype's code, copy and design were generated with **Claude (Anthropic)** and reviewed by Team Sanforce. No AI model or API is integrated in the application itself. All "AI-assisted" behaviour is a labelled demo simulation. _Edit this section to list any other AI tools your team actually used._
+AI tools were used during development: this prototype's code, copy and design were generated with **Claude (Anthropic)** and reviewed by Team Sanforce. No AI model or API is integrated in the application itself. All "AI-assisted" behaviour is a labelled demo simulation.
 
 ## License
 
